@@ -6,7 +6,7 @@ from django.shortcuts import get_object_or_404, redirect, render
 from .forms import SignUpForm
 from django.contrib.auth import login
 
-from .models import Product, CartItem, Order, OrderItem
+
 
 def home(request):
      return render(request, 'store/index.html')
