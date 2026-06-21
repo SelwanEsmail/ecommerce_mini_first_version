@@ -1,0 +1,22 @@
+# ──────────────────────────────────────────────────────────────────────────────
+#  Requirements — Predicting QoS Metrics in Public Networks using AI Techniques
+#  Install with:  pip install -r requirements_qos.txt
+# ──────────────────────────────────────────────────────────────────────────────
+
+# Core scientific stack
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# Deep Learning
+tensorflow>=2.13.0          # CPU; swap for tensorflow-gpu if CUDA is available
+
+# Visualization  (IEEE-style plots)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Kaggle CLI (optional — for downloading the dataset)
+kaggle>=1.5.16
